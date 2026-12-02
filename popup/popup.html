@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ClearView Ad Blocker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>ClearView</h2>
+    <p id="status-text">Protection is <strong>ON</strong></p>
+    
+    <label class="switch">
+      <input type="checkbox" id="toggle-blocker" checked />
+      <span class="slider"></span>
+    </label>
+
+    <div class="stats">
+      <span>Ads Blocked Today:</span>
+      <strong id="blocked-count">0</strong>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
